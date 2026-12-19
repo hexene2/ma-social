@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ma-social</title>
+</head>
+<style>
+    :root{--color: black;}
+    *{margin: 0;padding: 0;}
+    body{
+        min-height: 100vh;
+    }
+    .nav{
+        display: flex;
+        justify-content: space-between;
+        padding: 16px;
+            
+    }
+    .nav > span{margin: 10px;}
+        /* 1. PHONE (Default styles — no @media needed) */
+    /* Targets screens up to 767px wide */
+
+    .main {
+        width: 100%;
+        padding: 16px;
+    }
+    .minH100{min-height: 100%;}
+    /* 2. TABLET */
+    /* Targets screens 768px and wider */
+    @media (min-width: 768px) {
+    .main{
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 24px;
+    }
+    }
+
+    /* 3. PC / DESKTOP */
+    /* Targets screens 1024px and wider */
+    @media (min-width: 1024px) {
+    .main {
+        max-width: 900px;
+        padding: 32px;
+        }
+    }
+    .padding10px{padding: 10px;}
+    a{color: var(--color);}
+
+    .link{
+        width: 60%;
+        background-color: var(-accesent);
+        margin: 10px auto;
+        padding: 16px;
+
+    }
+</style>
+<body>
+    <div class="nav">
+        <span> <a href="">svg{ma logo ill add latter}</a> </span> 
+        <span><a class="padding10px" href="work">work</a> <a class="padding10px" href="contact">contact</a></span>
+    </div>
+    <div class="wrapper minH100">
+        <div class="main minH100">
+            <!-- links -->
+             <div class="link">
+                <h1>instagram</h1>
+                <a href="instalinkill add it">@hexene</a>
+             </div>
+             <div class="link">
+                <h1>youtube</h1>
+                <a href="instalinkill add it">@hexene</a>
+             </div>
+        </div>
+    </div>
+</body>
+</html>
